@@ -1,5 +1,5 @@
 ```php
-<form class="col-sm-6" action="<?php echo admin_url('admin-ajax.php') ?>" method="post">
+<form action="<?php echo admin_url('admin-ajax.php') ?>" method="post">
 
 	<?php
 	$poll = current(get_posts('post_type=poll&posts_per_page=1'));
